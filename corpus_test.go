@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	mf4 "github.com/LincolnG4/GoMDF"
+	mf4 "github.com/LincolnG4/GoMDF/v2"
 )
 
 // TestCorpus opens and fully reads every MF4 file under $GOMDF_CORPUS

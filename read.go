@@ -6,10 +6,10 @@ import (
 	"runtime"
 	"sync"
 
-	"github.com/LincolnG4/GoMDF/internal/blocks"
-	"github.com/LincolnG4/GoMDF/internal/conversion"
-	"github.com/LincolnG4/GoMDF/internal/datasection"
-	"github.com/LincolnG4/GoMDF/internal/records"
+	"github.com/LincolnG4/GoMDF/v2/internal/blocks"
+	"github.com/LincolnG4/GoMDF/v2/internal/conversion"
+	"github.com/LincolnG4/GoMDF/v2/internal/datasection"
+	"github.com/LincolnG4/GoMDF/v2/internal/records"
 )
 
 // ReadOption configures Channel.Read, File.ReadAll and ChannelGroup.Chunks.

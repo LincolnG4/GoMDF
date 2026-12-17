@@ -1,6 +1,6 @@
 package blocks
 
-import "github.com/LincolnG4/GoMDF/internal/source"
+import "github.com/LincolnG4/GoMDF/v2/internal/source"
 
 // DZ is a zipped data block header. The compressed payload is NOT loaded
 // here; DataAddr/DataLength locate it for lazy decompression.

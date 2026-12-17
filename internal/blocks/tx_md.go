@@ -4,7 +4,7 @@ import (
 	"bytes"
 	"encoding/xml"
 
-	"github.com/LincolnG4/GoMDF/internal/source"
+	"github.com/LincolnG4/GoMDF/v2/internal/source"
 )
 
 // DecodeText decodes a TX or MD block at addr and returns its text with

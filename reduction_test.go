@@ -5,7 +5,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	mf4 "github.com/LincolnG4/GoMDF"
+	mf4 "github.com/LincolnG4/GoMDF/v2"
 )
 
 // TestSampleReduction reads the corpus sample-reduction example and

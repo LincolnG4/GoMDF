@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"io"
 
-	"github.com/LincolnG4/GoMDF/internal/blocks"
+	"github.com/LincolnG4/GoMDF/v2/internal/blocks"
 )
 
 // Attachment is a file attached to the measurement, either embedded in

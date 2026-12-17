@@ -1,6 +1,6 @@
 package blocks
 
-import "github.com/LincolnG4/GoMDF/internal/source"
+import "github.com/LincolnG4/GoMDF/v2/internal/source"
 
 // SR is a sample reduction block. Decoded for completeness; reduced data
 // is not exposed by the public API yet.

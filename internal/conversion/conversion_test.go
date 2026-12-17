@@ -4,7 +4,7 @@ import (
 	"math"
 	"testing"
 
-	"github.com/LincolnG4/GoMDF/internal/blocks"
+	"github.com/LincolnG4/GoMDF/v2/internal/blocks"
 )
 
 func compile(t *testing.T, cc *blocks.CC, refs []Ref, intIn bool) *Conversion {

@@ -18,7 +18,7 @@ import (
 	"fmt"
 	"math"
 
-	"github.com/LincolnG4/GoMDF/internal/source"
+	"github.com/LincolnG4/GoMDF/v2/internal/source"
 )
 
 const (

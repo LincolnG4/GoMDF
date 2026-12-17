@@ -4,7 +4,7 @@ import (
 	"math"
 	"testing"
 
-	"github.com/LincolnG4/GoMDF/internal/blocks"
+	"github.com/LincolnG4/GoMDF/v2/internal/blocks"
 )
 
 func extractAll(t *testing.T, spec ColumnSpec, buf []byte, recSize, count int) *Column {

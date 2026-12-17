@@ -1,6 +1,6 @@
 package blocks
 
-import "github.com/LincolnG4/GoMDF/internal/source"
+import "github.com/LincolnG4/GoMDF/v2/internal/source"
 
 // FH is a file history block.
 type FH struct {

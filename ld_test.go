@@ -3,7 +3,7 @@ package mf4_test
 import (
 	"testing"
 
-	mf4 "github.com/LincolnG4/GoMDF"
+	mf4 "github.com/LincolnG4/GoMDF/v2"
 )
 
 // buildColumnFixture writes an MDF 4.2 column-storage file: 4 records of

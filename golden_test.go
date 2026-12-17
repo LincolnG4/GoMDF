@@ -10,7 +10,7 @@ import (
 	"strings"
 	"testing"
 
-	mf4 "github.com/LincolnG4/GoMDF"
+	mf4 "github.com/LincolnG4/GoMDF/v2"
 )
 
 // TestGolden compares converted sample values against asammdf-generated

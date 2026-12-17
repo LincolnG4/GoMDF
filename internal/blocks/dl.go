@@ -1,6 +1,6 @@
 package blocks
 
-import "github.com/LincolnG4/GoMDF/internal/source"
+import "github.com/LincolnG4/GoMDF/v2/internal/source"
 
 // DL is a data list block: an ordered list of data blocks (DT/DV/SD/RD or
 // DZ) forming one logical data section.

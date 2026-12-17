@@ -4,7 +4,7 @@ import (
 	"math"
 	"testing"
 
-	mf4 "github.com/LincolnG4/GoMDF"
+	mf4 "github.com/LincolnG4/GoMDF/v2"
 )
 
 // sawtooth is the known first-124-sample pattern of the int8 channel

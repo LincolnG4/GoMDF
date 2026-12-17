@@ -9,7 +9,7 @@ import (
 	"fmt"
 	"math"
 
-	"github.com/LincolnG4/GoMDF/internal/blocks"
+	"github.com/LincolnG4/GoMDF/v2/internal/blocks"
 )
 
 // Ref is one resolved cc_ref entry: either the text of a TX block or a

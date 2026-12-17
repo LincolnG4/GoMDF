@@ -5,8 +5,8 @@ import (
 	"io"
 	"time"
 
-	"github.com/LincolnG4/GoMDF/internal/blocks"
-	"github.com/LincolnG4/GoMDF/internal/source"
+	"github.com/LincolnG4/GoMDF/v2/internal/blocks"
+	"github.com/LincolnG4/GoMDF/v2/internal/source"
 )
 
 // File is an open MDF 4.x file. Metadata (groups, channels, conversions)

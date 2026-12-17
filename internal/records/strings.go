@@ -4,7 +4,7 @@ import (
 	"bytes"
 	"unicode/utf16"
 
-	"github.com/LincolnG4/GoMDF/internal/blocks"
+	"github.com/LincolnG4/GoMDF/v2/internal/blocks"
 )
 
 func extractStrings(col *Column, spec ColumnSpec, buf []byte, recSize, count, nBytes int) {

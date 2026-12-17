@@ -1,6 +1,6 @@
 package blocks
 
-import "github.com/LincolnG4/GoMDF/internal/source"
+import "github.com/LincolnG4/GoMDF/v2/internal/source"
 
 // HL is a header list block: precedes a DL chain whose data blocks are all
 // DZ blocks with the given zip type.

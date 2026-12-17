@@ -6,7 +6,7 @@ import (
 	"testing"
 	"time"
 
-	mf4 "github.com/LincolnG4/GoMDF"
+	mf4 "github.com/LincolnG4/GoMDF/v2"
 )
 
 // roundTrip writes a file with fn and reopens it with the reader.

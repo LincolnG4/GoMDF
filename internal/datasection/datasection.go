@@ -15,8 +15,8 @@ import (
 	"sort"
 	"sync"
 
-	"github.com/LincolnG4/GoMDF/internal/blocks"
-	"github.com/LincolnG4/GoMDF/internal/source"
+	"github.com/LincolnG4/GoMDF/v2/internal/blocks"
+	"github.com/LincolnG4/GoMDF/v2/internal/source"
 )
 
 // ErrUnsupported marks valid MDF layouts this package cannot read yet.

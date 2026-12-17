@@ -3,8 +3,8 @@ package datasection
 import (
 	"fmt"
 
-	"github.com/LincolnG4/GoMDF/internal/blocks"
-	"github.com/LincolnG4/GoMDF/internal/source"
+	"github.com/LincolnG4/GoMDF/v2/internal/blocks"
+	"github.com/LincolnG4/GoMDF/v2/internal/source"
 )
 
 // NewColumnStorage resolves an MDF 4.2 column-storage section (an LD

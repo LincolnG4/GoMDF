@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/LincolnG4/GoMDF/internal/datasection"
+	"github.com/LincolnG4/GoMDF/v2/internal/datasection"
 )
 
 // arrayElement is the per-element record source of a "fragmented" array

@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"io"
 
-	"github.com/LincolnG4/GoMDF/internal/datasection"
-	"github.com/LincolnG4/GoMDF/internal/source"
+	"github.com/LincolnG4/GoMDF/v2/internal/datasection"
+	"github.com/LincolnG4/GoMDF/v2/internal/source"
 )
 
 // deinterleaved returns the record stream for one record ID of an

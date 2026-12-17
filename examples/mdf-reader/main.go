@@ -7,7 +7,7 @@ import (
 	"log"
 	"os"
 
-	mf4 "github.com/LincolnG4/GoMDF"
+	mf4 "github.com/LincolnG4/GoMDF/v2"
 )
 
 func main() {

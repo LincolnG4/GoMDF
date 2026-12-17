@@ -5,8 +5,8 @@ import (
 	"os"
 	"sync"
 
-	"github.com/LincolnG4/GoMDF/internal/blocks"
-	"github.com/LincolnG4/GoMDF/internal/datasection"
+	"github.com/LincolnG4/GoMDF/v2/internal/blocks"
+	"github.com/LincolnG4/GoMDF/v2/internal/datasection"
 )
 
 func osOpen(path string) (*os.File, error) { return os.Open(path) }

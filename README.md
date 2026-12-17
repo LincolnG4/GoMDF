@@ -46,7 +46,7 @@ Full usage documentation: **[docs/MANUAL.md](docs/MANUAL.md)**.
 ## Install
 
 ```
-go get github.com/LincolnG4/GoMDF
+go get github.com/LincolnG4/GoMDF/v2
 ```
 
 ## Usage

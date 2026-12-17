@@ -3,7 +3,7 @@ package mf4
 import (
 	"time"
 
-	"github.com/LincolnG4/GoMDF/internal/blocks"
+	"github.com/LincolnG4/GoMDF/v2/internal/blocks"
 )
 
 // EventType classifies an event block (ev_type).

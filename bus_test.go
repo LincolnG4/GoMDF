@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	mf4 "github.com/LincolnG4/GoMDF"
+	mf4 "github.com/LincolnG4/GoMDF/v2"
 )
 
 // TestBusDecoding decodes the corpus CAN logs with their embedded DBC

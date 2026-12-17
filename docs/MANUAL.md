@@ -21,13 +21,13 @@ for automotive measurement data. This manual covers the full API; the
 ## 1. Installation
 
 ```
-go get github.com/LincolnG4/GoMDF
+go get github.com/LincolnG4/GoMDF/v2
 ```
 
 Requires Go 1.23+. The only dependency is `github.com/edsrzf/mmap-go`.
 
 ```go
-import mf4 "github.com/LincolnG4/GoMDF"
+import mf4 "github.com/LincolnG4/GoMDF/v2"
 ```
 
 ## 2. Concepts

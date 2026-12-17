@@ -11,7 +11,7 @@ package records
 import (
 	"fmt"
 
-	"github.com/LincolnG4/GoMDF/internal/blocks"
+	"github.com/LincolnG4/GoMDF/v2/internal/blocks"
 )
 
 // Kind is the native storage class of an extracted column.

@@ -3,7 +3,7 @@ package mf4_test
 import (
 	"testing"
 
-	mf4 "github.com/LincolnG4/GoMDF"
+	mf4 "github.com/LincolnG4/GoMDF/v2"
 )
 
 // Records are (f64 time, u8 value) = 9 bytes for all array fixtures.

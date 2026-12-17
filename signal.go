@@ -1,7 +1,7 @@
 package mf4
 
 import (
-	"github.com/LincolnG4/GoMDF/internal/records"
+	"github.com/LincolnG4/GoMDF/v2/internal/records"
 )
 
 // SampleType tells which Signal slice is populated.

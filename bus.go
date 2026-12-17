@@ -7,7 +7,7 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/LincolnG4/GoMDF/internal/dbc"
+	"github.com/LincolnG4/GoMDF/v2/internal/dbc"
 )
 
 // BusDatabase is a parsed bus description (a CAN .dbc database) used to

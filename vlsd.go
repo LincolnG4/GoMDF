@@ -3,9 +3,9 @@ package mf4
 import (
 	"fmt"
 
-	"github.com/LincolnG4/GoMDF/internal/blocks"
-	"github.com/LincolnG4/GoMDF/internal/datasection"
-	"github.com/LincolnG4/GoMDF/internal/records"
+	"github.com/LincolnG4/GoMDF/v2/internal/blocks"
+	"github.com/LincolnG4/GoMDF/v2/internal/datasection"
+	"github.com/LincolnG4/GoMDF/v2/internal/records"
 )
 
 // resolveVLSD turns a column of byte offsets (as extracted from the

@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/LincolnG4/GoMDF/internal/blocks"
-	"github.com/LincolnG4/GoMDF/internal/conversion"
+	"github.com/LincolnG4/GoMDF/v2/internal/blocks"
+	"github.com/LincolnG4/GoMDF/v2/internal/conversion"
 )
 
 // ChannelType classifies a channel (cn_type).
